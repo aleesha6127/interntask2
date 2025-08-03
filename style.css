@@ -1,0 +1,92 @@
+/* General Page Style */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header Styling */
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #4CAF50, #2e8b57);
+  color: white;
+  padding: 30px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 10px;
+}
+
+.role {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+header .links {
+  margin-top: 15px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  margin: 5px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.linkedin {
+  background-color: #0077b5;
+  color: white;
+}
+
+.linkedin:hover {
+  background-color: #005f8b;
+}
+
+.github {
+  background-color: #333;
+  color: white;
+}
+
+.github:hover {
+  background-color: #111;
+}
+
+/* Section Styling */
+section {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #2e8b57;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #2e8b57;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+  font-size: 0.9em;
+}
